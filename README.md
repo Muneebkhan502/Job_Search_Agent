@@ -1,3 +1,4 @@
+
 # Job-Hunting Agent
 
 An AI agent that **finds a job opening, drafts an application and tracks it**.
@@ -65,3 +66,7 @@ Commit and push it, then submit your repo link in the classroom.
 - Drafts are saved in `applications/`, which stays on your computer and is not uploaded to GitHub.
 - This repo is public. Keep your phone number, email and address out of `profile.md`.
 - Free keys have daily limits. OpenRouter allows about 50 free requests a day, and one run uses around 5.
+=======
+# Job_Search_Agent
+Job_Search_Agent is a simple agent sysyem that search for a job while you give your profile and it search for you also write a short job letter
+
